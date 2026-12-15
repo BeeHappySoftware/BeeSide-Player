@@ -1,0 +1,3 @@
+/* Official supplied HVIF; retain the existing MIME signature for upgrades. */
+resource app_signature "application/x-vnd.beataddict";
+resource(101, "BEOS:ICON") #'VICN' import "BeeSidePlayer.hvif";

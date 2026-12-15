@@ -1,0 +1,6 @@
+Bee Side Player — formerly Audioaddict, derived from Aurelia.
+Original application ownership: confirmed by the project owner.
+Thanks to the Haiku community, Haiku, Inc., Dario Casalinuovo,
+libcurl and Expat contributors, Radio Browser and Podcast Index.
+Hertz — Chief Listening Officer.
+Independent project; no official affiliation or endorsement is implied.

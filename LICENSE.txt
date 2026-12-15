@@ -95,7 +95,7 @@ services. No payment may be required to obtain the Work itself.
 6. Names, logos and mascot
 
 You may reproduce the Bee Happy Software name, Bee Side Player name,
-Bee Happy Software badge, Hertz mascot, animations and application icons as included in
+Hertz mascot, badge, animations and application icons as included in
 unchanged copies of the Work. You may also use them in accurate
 screenshots, documentation and attribution concerning the Work.
 

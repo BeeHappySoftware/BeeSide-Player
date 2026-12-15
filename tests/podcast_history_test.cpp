@@ -1,0 +1,4 @@
+#include "PodcastHistory.h"
+#include <cassert>
+#include <iostream>
+int main(){using namespace Podcasts;History h;h["0123456789abcdef"]={123.5,600,false,100};h["fedcba9876543210"]={600,600,true,101};auto saved=ParseHistory(SerializeHistory(h)+"garbage\n0123456789abcdef -2 600 0 5\n");assert(saved.size()==2);auto p=saved.at("0123456789abcdef");assert(p.position==123.5&&p.updated==100&&InProgress(p)&&Percent(p)==20&&ResumePosition(p,600)==123.5);assert(ResumePosition(p,100)==0);auto done=saved.at("fedcba9876543210");assert(done.completed&&!InProgress(done)&&Percent(done)==100&&ResumePosition(done,600)==0);assert(Percent({15,0,false,0})==0);assert(SkipPosition(100,600,-1)==85);assert(SkipPosition(100,600,1)==130);assert(SkipPosition(5,600,-1)==0);assert(SkipPosition(590,600,1)==600);assert(SkipPosition(10,0,1)==10);assert(SkipPosition(10,0,-1)==0);assert(SkipPosition(600,600,-1)==585);std::cout<<"Podcast history tests passed\n";}

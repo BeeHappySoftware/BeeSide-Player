@@ -1,0 +1,13 @@
+Hertz artwork — release clearance pending
+The dancing and sleeping GIFs were supplied by the project owner and are
+reported to originate from Gemini. Embedded sprite arrays are derived from
+those animations. No independent confirmation of the generation terms,
+reference artwork rights or permission for public redistribution has been
+obtained. This development archive is not a grant of artwork rights.
+Confirm provenance and distribution permission before public release, or
+replace/remove the artwork. The Bee Side Player HVIF icon was supplied by the project owner; confirm
+its provenance and distribution rights as part of release clearance.
+
+Bee Happy Software logo: supplied by the project owner for documentation and branding.
+Section 6 of LICENSE.txt governs branding only to the extent rights are held;
+confirm underlying artwork rights before public distribution.

@@ -1,0 +1,13 @@
+Bee Side Player — privacy information (development preview)
+No application account or advertising is required. Settings, subscriptions,
+listening history, favourites, playlists, downloads and artwork caches are
+stored locally under ~/config/settings/Audioaddict for upgrade compatibility.
+Radio searches and station identifiers (including tune-in click reporting)
+are sent to Radio Browser. Podcast search terms are sent to Podcast Index.
+Feed refreshes, artwork requests, radio playback and episode downloads contact
+third-party hosts and may follow redirects. These services receive ordinary
+network information such as IP addresses and application user-agent strings;
+their own privacy policies apply. Some streams use unencrypted HTTP.
+Terminal diagnostics may contain local paths and network information; review
+logs before sharing. No separate application analytics service was identified
+in this review. This is not a complete runtime network audit.
