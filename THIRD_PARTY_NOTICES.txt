@@ -1,0 +1,37 @@
+Bee Side Player — third-party notices
+
+Vendored AdapterIO.h: Copyright 2016 Haiku, Inc. All rights reserved.
+Vendored AdapterIO.cpp: Copyright 2016 Dario Casalinuovo. All rights reserved.
+Both files identify the MIT License. The following permission notice applies to them:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+External system libraries (not bundled by the current package target):
+Haiku system kits — principally MIT, with component-specific exceptions:
+https://github.com/haiku/haiku/blob/master/License.md
+libcurl — curl licence: https://curl.se/docs/copyright.html
+Expat — MIT: https://github.com/libexpat/libexpat/blob/master/expat/COPYING
+GCC runtime — consult the installed runtime package licences and exception.
+Before bundling any external binaries, audit their exact versions and all
+transitive dependencies and include their required notices and source offers.
+
+Radio Browser and Podcast Index are external services, not vendored server
+software. Service terms apply independently of this application licence.
+https://api.radio-browser.info/
+https://github.com/Podcastindex-org/legal/blob/main/TermsOfService.md
