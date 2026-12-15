@@ -1,5 +1,21 @@
 # Bee Side Player 0.9.13 — Proportional cabinet resizing
 
+<p align="center">
+  <img src="branding/BeeHappySoftware.png" alt="Bee Happy Software" width="190">
+</p>
+
+<p align="center"><strong>Music · Radio · Podcasts</strong><br><em>Inspired by the past. Tuned for the future.</em></p>
+
+## The Retro Collection
+
+| Original Classic | Walnut Heritage | Vintage Traveller |
+| --- | --- | --- |
+| ![Original Classic cabinet preview](artwork/preview-classic.png) | ![Walnut Heritage cabinet preview](artwork/preview-walnut.png) | ![Vintage Traveller cabinet preview](artwork/preview-traveller.png) |
+
+*Cabinet renderer previews, rather than live application screenshots.*
+
+
+
 New name and supplied HVIF icon. Based on Bee reTuned 0.9.11; its radio cancellation logic is retained. Existing package identity, MIME signature and Audioaddict settings directory are retained for upgrades. Quit the old build before launching this one. Native testing and public release clearance are outstanding.
 
 See the [illustrated user manual](docs/Bee_Side_Player_User_Manual.pdf).
