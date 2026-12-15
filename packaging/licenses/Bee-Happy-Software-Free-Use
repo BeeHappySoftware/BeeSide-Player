@@ -1,0 +1,172 @@
+BEE HAPPY SOFTWARE FREE USE LICENCE
+Version 1.0
+
+Bee Side Player
+Copyright © 2026 Bee Happy Software.
+All rights reserved except as expressly granted below.
+
+1. Scope
+
+This licence covers Bee Side Player source code, compiled programs,
+installer packages, documentation and other materials released under this
+licence (the Work). It also applies to the covered parts of modified versions.
+Section 6 sets special rules for branding. Section 7 addresses third-party
+materials.
+
+"Licensor" means each copyright holder granting rights under this licence,
+only to the extent of the rights that holder controls. "You" means an
+individual or organisation exercising those rights. "Distribute" means
+supplying a copy to another person or organisation, including through a
+download, repository, package collection, physical medium or device.
+
+2. Permission to use and modify
+
+Subject to these terms, each Licensor grants you a worldwide, non-exclusive,
+royalty-free licence for the duration of the applicable copyright to:
+
+  a. download, install, run and copy the Work on any number of devices;
+  b. study, test, compile, translate, adapt and modify the Work;
+  c. create and maintain forks; and
+  d. distribute original or modified copies in source or compiled form
+     without charge, subject to sections 3 to 7.
+
+These permissions apply to personal, educational, charitable, governmental
+and business use. You may use the Work in a business, including in paid
+work for clients. This licence does not restrict the sale of your own
+independent work created using the player.
+
+3. Free distribution and attribution
+
+When you distribute the Work, you must:
+
+  a. give each recipient a complete copy of this licence, in a file or an
+     accessible location inside the distributed package;
+  b. preserve existing copyright, attribution, licence and disclaimer
+     notices, including applicable third-party notices;
+  c. identify modified versions prominently as modified, name the
+     modifier or project responsible and give a brief description and
+     date of the changes;
+  d. provide the covered Work, including your modifications to it, under
+     this same licence, without imposing additional restrictions on the
+     rights granted here; and
+  e. comply with the branding requirements in section 6.
+
+You may add accurate copyright notices for your own contributions. You
+retain ownership of them. This licence does not require you to publish
+private changes or supply source code with a compiled copy. If you
+distribute source code, the same terms apply to it.
+
+4. No resale or paid distribution
+
+Unless you have separate written permission from the relevant rights
+holders, you must not sell, rent, lease or otherwise distribute the Work
+in exchange for money, goods, services or other consideration. This
+restriction applies to original and modified copies, including renamed
+versions, source archives, binaries, updates and Haiku HPKG packages.
+
+In particular, you must not:
+
+  a. charge a fee for a copy, download, licence key or access to the Work;
+  b. require a purchase, subscription, membership fee or donation to
+     obtain or use a copy;
+  c. include the Work as part of a paid software bundle, commercial
+     distribution, paid physical medium or device offered for sale with
+     the Work preinstalled; or
+  d. disguise a distribution charge as a handling, packaging, hosting,
+     installation or service fee.
+
+Offering another copy free of charge does not authorise a paid distribution.
+
+5. Permitted services, donations and hosting
+
+You may accept genuinely voluntary donations if payment gives no special
+access to the Work and is not required to obtain or use it.
+
+You may charge for genuine, separately identifiable services such as
+support, training, installation or development. Any copy supplied must
+be free of charge. A recipient must be able to decline the paid service
+and still obtain that same distributed version from you without payment.
+The service must not be a means of selling copies.
+
+You may host the Work in a freely accessible repository, mirror or package
+depot, including on a commercial platform that offers unrelated paid
+services. No payment may be required to obtain the Work itself.
+
+6. Names, logos and mascot
+
+You may reproduce the Bee Happy Software name, Bee Side Player name,
+Hertz mascot, badge, animations and application icons as included in
+unchanged copies of the Work. You may also use them in accurate
+screenshots, documentation and attribution concerning the Work.
+
+When distributing a modified version, use a distinct product name and
+replace the original publisher branding, mascot, animation and icons
+in the product and its packaging unless you have separate written
+permission. Retain the original text attribution, for example:
+
+    Based on Bee Side Player by Bee Happy Software.
+    Independently modified. No endorsement is implied.
+
+You may retain internal technical identifiers where needed for
+compatibility. You must not present a fork as an official release or
+imply sponsorship or endorsement. No general trademark licence or right
+to use the artwork for unrelated products or merchandise is granted.
+
+7. Third-party material and independent rights
+
+Separately licensed third-party components, libraries, artwork and other
+materials remain subject to their own terms. Their licences prevail for
+those materials. This licence grants no rights the Licensor does not hold
+and does not change the terms of independent software merely used with
+the Work.
+
+Nothing here limits rights available under applicable law independently
+of this licence, or permissions separately granted by a rights holder,
+including applicable platform permissions for hosting, viewing and
+forking a public repository.
+
+8. Contributions
+
+Unless separately agreed in writing, a contribution you intentionally
+submit for inclusion in this project is offered under this licence. You
+retain copyright in your contribution and grant the permissions needed
+to include and distribute it on those terms. Submit only material you
+have authority to license. No copyright assignment is required.
+
+9. No warranty
+
+To the fullest extent permitted by applicable law, the Work is provided
+"as is" and "as available", without express or implied warranties,
+including warranties of merchantability, fitness for a particular
+purpose, accuracy and non-infringement. No Licensor promises support,
+updates, compatibility or uninterrupted operation.
+
+10. Limitation of liability
+
+To the fullest extent permitted by applicable law, no Licensor or
+contributor is liable for loss or damage arising from the Work or its
+use or inability to be used, including lost data, profits or business
+interruption. Nothing in this licence excludes or limits liability
+that cannot lawfully be excluded or limited.
+
+11. Termination and reinstatement
+
+Your permissions terminate automatically if you breach these terms.
+They are automatically reinstated if you cease the breach and remedy
+it within 30 days after first becoming aware of it. Otherwise, written
+reinstatement from the relevant Licensor is required. Reinstatement
+does not waive claims for an earlier breach.
+
+Termination does not affect compliant recipients who received copies
+under this licence. Sections 6, 7, 9, 10, 11 and 12 continue to apply
+to the extent relevant after termination.
+
+12. General terms
+
+If a provision is unenforceable, the remaining provisions continue to
+apply to the extent permitted by law. No waiver of one breach waives
+another. This version continues to govern copies released under it
+unless the relevant rights holders offer other terms and you choose
+to accept them. Rights not expressly granted are reserved.
+
+End of Bee Happy Software Free Use Licence, version 1.0.
